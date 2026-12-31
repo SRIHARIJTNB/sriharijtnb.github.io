@@ -1351,18 +1351,66 @@
   "section": "more",
   "company": "",
   "client": "Mobile app",
-  "title": "Cendrol",
-  "description": "A mobile app that lets homeowners follow their construction project, in a bold yellow and dark blue system.",
+  "title": "Cendrol app",
+  "description": "A mobile app to follow construction projects, budgets and live work locations, designed in Figma in yellow and charcoal on white.",
   "columns": 1,
-  "unit": "pieces",
+  "unit": "pages",
   "backdrop": "repeating-linear-gradient(0deg,rgba(255,255,255,.10) 0 1px,transparent 1px 16px),repeating-linear-gradient(90deg,rgba(255,255,255,.10) 0 1px,transparent 1px 16px),repeating-linear-gradient(0deg,rgba(255,255,255,.18) 0 1px,transparent 1px 80px),repeating-linear-gradient(90deg,rgba(255,255,255,.18) 0 1px,transparent 1px 80px),linear-gradient(135deg,#16294D,#24447A)",
   "pieces": [
    {
-    "src": "images/cendrol/01.webp",
-    "thumb": "images/cendrol/01-s.webp",
-    "w": 1000,
-    "h": 1250,
+    "src": "images/cendrol/app-1.webp",
+    "thumb": "images/cendrol/app-1-s.webp",
+    "w": 1600,
+    "h": 900,
     "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/cendrol/app-2.webp",
+    "thumb": "images/cendrol/app-2-s.webp",
+    "w": 1600,
+    "h": 900,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/cendrol/app-3.webp",
+    "thumb": "images/cendrol/app-3-s.webp",
+    "w": 1600,
+    "h": 900,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/cendrol/app-4.webp",
+    "thumb": "images/cendrol/app-4-s.webp",
+    "w": 1600,
+    "h": 900,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/cendrol/app-5.webp",
+    "thumb": "images/cendrol/app-5-s.webp",
+    "w": 1600,
+    "h": 900,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/cendrol/app-6.webp",
+    "thumb": "images/cendrol/app-6-s.webp",
+    "w": 1600,
+    "h": 900,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/cendrol/app-7.webp",
+    "thumb": "images/cendrol/app-7-s.webp",
+    "w": 1600,
+    "h": 900,
+    "cover": 0,
     "gallery": true
    }
   ]
