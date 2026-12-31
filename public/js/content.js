@@ -2,7 +2,8 @@
 export const SECTIONS = [
   { id: 'company', title: 'Company work', text: 'Designs made for the companies I worked with.' },
   { id: 'tests', title: 'Design tests', text: 'Briefs that companies gave me to evaluate my design skills.' },
-  { id: 'more', title: 'Apps, logos and 3D', text: 'Interface design, wordmarks and 3D scenes.' }
+  { id: 'uiux', title: 'UI & UX Projects', text: 'Mobile apps, a dashboard and a landing page.' },
+  { id: 'more', title: 'Logos and 3D', text: 'Wordmarks and 3D scenes.' }
 ];
 
 export const COMPANIES = {
@@ -45,6 +46,6 @@ export const CONTACTS = [
     text: '+370 693 06134',
     href: `https://wa.me/37069306134?text=${encodeURIComponent('Hello Srihari, I saw your portfolio.')}`
   },
-  { id: 'resume', name: 'Resume', text: 'Open the PDF', href: 'resume/Srihari-J-Resume.pdf' },
+  { id: 'resume', name: 'Resume', text: 'Download resume', href: 'resume/Srihari-J-Resume.pdf' },
   { id: 'behance', name: 'Behance', text: 'sriharijothima1', href: 'https://www.behance.net/sriharijothima1' }
 ];

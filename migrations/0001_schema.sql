@@ -1,6 +1,6 @@
 CREATE TABLE projects (
   id          TEXT PRIMARY KEY,
-  section     TEXT NOT NULL CHECK (section IN ('company', 'tests', 'more')),
+  section     TEXT NOT NULL CHECK (section IN ('company', 'tests', 'uiux', 'more')),
   company     TEXT NOT NULL DEFAULT '',
   client      TEXT NOT NULL,
   title       TEXT NOT NULL,

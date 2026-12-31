@@ -1348,7 +1348,7 @@
  },
  {
   "id": "cendrol",
-  "section": "more",
+  "section": "uiux",
   "company": "",
   "client": "Mobile app",
   "title": "Cendrol app",
@@ -1409,7 +1409,7 @@
  },
  {
   "id": "blood-atm",
-  "section": "more",
+  "section": "uiux",
   "company": "",
   "client": "Personal project",
   "title": "Blood ATM",
@@ -1478,7 +1478,7 @@
  },
  {
   "id": "eventhq",
-  "section": "more",
+  "section": "uiux",
   "company": "",
   "client": "EventHQ",
   "title": "Audience dashboard",
@@ -1499,7 +1499,7 @@
  },
  {
   "id": "cosmocloud",
-  "section": "more",
+  "section": "uiux",
   "company": "",
   "client": "Cosmocloud",
   "title": "Cosmocloud",

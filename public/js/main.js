@@ -144,9 +144,13 @@ function posters() {
     .sort((a, b) => a.turn - b.turn);
 }
 
-// Email opens the mail app, WhatsApp opens a chat, and the resume opens in a new tab.
+// Email opens the mail app, WhatsApp opens a chat, and the resume is downloaded.
 function drawContacts() {
-  const address = (c) => (c.id === 'email' ? { href: c.href } : { href: c.href, target: '_blank', rel: 'noopener' });
+  const address = ({ id, href }) => {
+    if (id === 'email') return { href };
+    if (id === 'resume') return { href, download: href.split('/').pop() };
+    return { href, target: '_blank', rel: 'noopener' };
+  };
   $('reach').append(...CONTACTS.map((c) => el('li', {}, el('span', {}, c.name), el('a', address(c), c.text))));
   document.querySelectorAll('[data-link]').forEach((a) =>
     Object.assign(
