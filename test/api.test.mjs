@@ -1,7 +1,7 @@
 // Runs the real backend with a throwaway local database.
 import assert from 'node:assert/strict';
 import { execFileSync, spawn } from 'node:child_process';
-import { mkdtempSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { after, before, test } from 'node:test';
@@ -50,7 +50,8 @@ test('serves the site and its files', async () => {
 
 test('lists every project with images that exist', async () => {
   const { body } = await api('projects');
-  assert.equal(body.length, 28);
+  const listed = JSON.parse(readFileSync('public/data/projects.json', 'utf8'));
+  assert.deepEqual(body.map((p) => p.id), listed.map((p) => p.id));
   for (const p of body) {
     assert.ok(p.pieces.some((c) => c.cover) && p.pieces.some((c) => c.gallery), p.id);
     for (const c of p.pieces) for (const f of [c.src, c.thumb]) assert.equal((await fetch(`${base}/${f}`, { method: 'HEAD' })).headers.get('content-type'), 'image/webp', f);
