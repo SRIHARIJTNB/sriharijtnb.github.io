@@ -1,0 +1,18 @@
+h1 { font-size: 44px; }
+h2 { font-size: 34px; margin: 48px 0 12px; }
+form { gap: 16px; }
+#login { max-width: 380px; margin-inline: auto; }
+#login .btn { justify-self: start; }
+article, .project { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-top: 14px; }
+article.new { border-color: var(--accent); }
+article p { white-space: pre-wrap; overflow-wrap: anywhere; margin-block: 8px; }
+.project { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; }
+.project img { border-radius: 6px; width: 100%; height: auto; }
+.project > div { display: grid; gap: 12px; }
+.check { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.check input { width: 20px; min-height: 20px; margin: 0; }
+.link { min-height: 44px; border: 0; background: none; color: var(--primary); font-weight: 600; text-decoration: underline; padding: 0; }
+.row { align-items: center; }
+#note { position: sticky; bottom: 12px; margin-top: 16px; padding: 12px 20px; border-radius: 10px; background: var(--primary); color: var(--paper); width: fit-content; }
+#note:empty { display: none; }
+@media (max-width: 600px) { .project { grid-template-columns: minmax(0, 1fr); } .project img { max-width: 120px; } }

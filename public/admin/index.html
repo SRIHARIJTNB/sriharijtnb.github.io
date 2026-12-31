@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Portfolio admin</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<main class="wrap band">
+  <form id="login" hidden>
+    <h1>Portfolio admin</h1>
+    <label for="password">Password<input id="password" type="password" autocomplete="current-password" required></label>
+    <button class="btn">Sign in</button>
+  </form>
+  <div id="panel" hidden>
+    <div class="head"><h1>Portfolio admin</h1><p class="row"><a href="../">See the site</a><button type="button" class="link" id="logout">Sign out</button></p></div>
+    <h2>Messages</h2>
+    <div id="messages"></div>
+    <h2>Projects</h2>
+    <p>Change a title or description, or hide a project from the site. Opens are from the last 30 days.</p>
+    <div id="projects"></div>
+  </div>
+  <p id="note" role="status"></p>
+</main>
+<script type="module" src="admin.js"></script>
+</body>
+</html>

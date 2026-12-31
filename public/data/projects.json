@@ -1,0 +1,1478 @@
+[
+ {
+  "id": "asal",
+  "section": "company",
+  "company": "Milky Mist Asal",
+  "client": "Milky Mist Asal",
+  "title": "Idly and parota food campaign",
+  "description": "Food posters where the food itself becomes the idea: an idly hourglass, a parota clock face, an idly that floats.",
+  "columns": 3,
+  "unit": "posters",
+  "backdrop": "linear-gradient(180deg,transparent 48.6%,#A9D46B 49% 51%,transparent 51.4%),repeating-linear-gradient(112deg,rgba(210,240,150,.16) 0 3px,transparent 4px 26px) 0 0/100% 50% no-repeat,repeating-linear-gradient(68deg,rgba(210,240,150,.16) 0 3px,transparent 4px 26px) 0 100%/100% 50% no-repeat,linear-gradient(180deg,#1C6B34,#2F8A3E 50%,#1C6B34)",
+  "pieces": [
+   {
+    "src": "images/asal/01.webp",
+    "thumb": "images/asal/01-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/asal/02.webp",
+    "thumb": "images/asal/02-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 2,
+    "gallery": true
+   },
+   {
+    "src": "images/asal/03.webp",
+    "thumb": "images/asal/03-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 3,
+    "gallery": true
+   },
+   {
+    "src": "images/asal/04.webp",
+    "thumb": "images/asal/04-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/asal/05.webp",
+    "thumb": "images/asal/05-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/asal/06.webp",
+    "thumb": "images/asal/06-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "booth",
+  "section": "company",
+  "company": "BosonQ Psi",
+  "client": "Event print",
+  "title": "Expo booth graphics",
+  "description": "Standees, a wide panel, a booth counter and a fascia, all in one teal and black look.",
+  "columns": 3,
+  "unit": "pieces",
+  "backdrop": "repeating-linear-gradient(0deg,rgba(9,84,78,.13) 0 1px,transparent 1px 34px),repeating-linear-gradient(90deg,rgba(9,84,78,.13) 0 1px,transparent 1px 34px),linear-gradient(160deg,#E9FBF3,#A9E8DA)",
+  "pieces": [
+   {
+    "src": "images/booth/01.webp",
+    "thumb": "images/booth/01-s.webp",
+    "w": 633,
+    "h": 1600,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/booth/02.webp",
+    "thumb": "images/booth/02-s.webp",
+    "w": 633,
+    "h": 1600,
+    "cover": 2,
+    "gallery": true
+   },
+   {
+    "src": "images/booth/03.webp",
+    "thumb": "images/booth/03-s.webp",
+    "w": 633,
+    "h": 1600,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/booth/04.webp",
+    "thumb": "images/booth/04-s.webp",
+    "w": 1362,
+    "h": 1600,
+    "cover": 3,
+    "gallery": true
+   },
+   {
+    "src": "images/booth/05.webp",
+    "thumb": "images/booth/05-s.webp",
+    "w": 1400,
+    "h": 958,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/booth/06.webp",
+    "thumb": "images/booth/06-s.webp",
+    "w": 1400,
+    "h": 263,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "bqpsocial",
+  "section": "company",
+  "company": "BosonQ Psi",
+  "client": "Social and video",
+  "title": "White paper and social posts",
+  "description": "Launch post for the QIEO white paper, LinkedIn posts and a training video thumbnail.",
+  "columns": 3,
+  "unit": "pieces",
+  "backdrop": "repeating-radial-gradient(circle at 100% 0%,rgba(255,255,255,.28) 0 2px,transparent 2.6px 30px),linear-gradient(135deg,#19C2AE,#0B7F86)",
+  "pieces": [
+   {
+    "src": "images/bqpsocial/01.webp",
+    "thumb": "images/bqpsocial/01-s.webp",
+    "w": 1080,
+    "h": 1081,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/bqpsocial/02.webp",
+    "thumb": "images/bqpsocial/02-s.webp",
+    "w": 1081,
+    "h": 1080,
+    "cover": 2,
+    "gallery": true
+   },
+   {
+    "src": "images/bqpsocial/03.webp",
+    "thumb": "images/bqpsocial/03-s.webp",
+    "w": 1080,
+    "h": 1081,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/bqpsocial/04.webp",
+    "thumb": "images/bqpsocial/04-s.webp",
+    "w": 1400,
+    "h": 761,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/bqpsocial/05.webp",
+    "thumb": "images/bqpsocial/05-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/bqpsocial/06.webp",
+    "thumb": "images/bqpsocial/06-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "decks",
+  "section": "company",
+  "company": "BosonQ Psi",
+  "client": "Presentations",
+  "title": "Engineering optimisation decks",
+  "description": "Slide decks that turn dense engineering topics into clear diagrams and short points.",
+  "columns": 3,
+  "unit": "slides",
+  "backdrop": "repeating-linear-gradient(0deg,rgba(20,70,110,.10) 0 1px,transparent 1px 14px),repeating-linear-gradient(90deg,rgba(20,70,110,.10) 0 1px,transparent 1px 14px),repeating-linear-gradient(0deg,rgba(20,70,110,.16) 0 1px,transparent 1px 70px),repeating-linear-gradient(90deg,rgba(20,70,110,.16) 0 1px,transparent 1px 70px),#EAF1F6",
+  "pieces": [
+   {
+    "src": "images/decks/01.webp",
+    "thumb": "images/decks/01-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/02.webp",
+    "thumb": "images/decks/02-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/03.webp",
+    "thumb": "images/decks/03-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/04.webp",
+    "thumb": "images/decks/04-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/05.webp",
+    "thumb": "images/decks/05-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/06.webp",
+    "thumb": "images/decks/06-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/07.webp",
+    "thumb": "images/decks/07-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/08.webp",
+    "thumb": "images/decks/08-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/09.webp",
+    "thumb": "images/decks/09-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/10.webp",
+    "thumb": "images/decks/10-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/11.webp",
+    "thumb": "images/decks/11-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/12.webp",
+    "thumb": "images/decks/12-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/13.webp",
+    "thumb": "images/decks/13-s.webp",
+    "w": 1383,
+    "h": 1600,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/14.webp",
+    "thumb": "images/decks/14-s.webp",
+    "w": 1400,
+    "h": 819,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/15.webp",
+    "thumb": "images/decks/15-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/16.webp",
+    "thumb": "images/decks/16-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/17.webp",
+    "thumb": "images/decks/17-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/18.webp",
+    "thumb": "images/decks/18-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/19.webp",
+    "thumb": "images/decks/19-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/20.webp",
+    "thumb": "images/decks/20-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/21.webp",
+    "thumb": "images/decks/21-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/22.webp",
+    "thumb": "images/decks/22-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/23.webp",
+    "thumb": "images/decks/23-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/24.webp",
+    "thumb": "images/decks/24-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/25.webp",
+    "thumb": "images/decks/25-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/decks/26.webp",
+    "thumb": "images/decks/26-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "templates",
+  "section": "company",
+  "company": "BosonQ Psi",
+  "client": "Presentations",
+  "title": "Slide templates and banners",
+  "description": "Title, contents and content backgrounds that keep every company deck consistent.",
+  "columns": 3,
+  "unit": "backgrounds",
+  "backdrop": "repeating-linear-gradient(135deg,rgba(120,235,220,.16) 0 8px,transparent 8px 22px),linear-gradient(135deg,#0A3B40,#0F5E61)",
+  "pieces": [
+   {
+    "src": "images/templates/01.webp",
+    "thumb": "images/templates/01-s.webp",
+    "w": 1024,
+    "h": 600,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/templates/02.webp",
+    "thumb": "images/templates/02-s.webp",
+    "w": 1024,
+    "h": 600,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/templates/03.webp",
+    "thumb": "images/templates/03-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/templates/04.webp",
+    "thumb": "images/templates/04-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/templates/05.webp",
+    "thumb": "images/templates/05-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/templates/06.webp",
+    "thumb": "images/templates/06-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/templates/07.webp",
+    "thumb": "images/templates/07-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/templates/08.webp",
+    "thumb": "images/templates/08-s.webp",
+    "w": 1400,
+    "h": 176,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/templates/09.webp",
+    "thumb": "images/templates/09-s.webp",
+    "w": 1400,
+    "h": 175,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "flyer",
+  "section": "company",
+  "company": "BosonQ Psi",
+  "client": "Print",
+  "title": "EV flyer and office invitation",
+  "description": "A two-sided flyer for EV simulation and an invitation to the office opening.",
+  "columns": 3,
+  "unit": "pieces",
+  "backdrop": "repeating-radial-gradient(circle at 0% 100%,rgba(255,255,255,.75) 0 12px,transparent 12.6px 44px),linear-gradient(135deg,#CBE86B,#8FD07A)",
+  "pieces": [
+   {
+    "src": "images/flyer/01.webp",
+    "thumb": "images/flyer/01-s.webp",
+    "w": 1088,
+    "h": 1400,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/flyer/02.webp",
+    "thumb": "images/flyer/02-s.webp",
+    "w": 1088,
+    "h": 1400,
+    "cover": 2,
+    "gallery": true
+   },
+   {
+    "src": "images/flyer/03.webp",
+    "thumb": "images/flyer/03-s.webp",
+    "w": 1201,
+    "h": 1600,
+    "cover": 3,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "diwali",
+  "section": "company",
+  "company": "BosonQ Psi",
+  "client": "Festive",
+  "title": "Diwali greeting",
+  "description": "A rangoli-style motif for the festive greeting, with a gold title animation.",
+  "columns": 2,
+  "unit": "pieces",
+  "backdrop": "repeating-radial-gradient(circle at 50% 50%,rgba(255,205,90,.55) 0 3px,transparent 3.6px 30px),repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,190,60,.16) 0 7.5deg,transparent 7.8deg 15.0deg),radial-gradient(circle,#A5204F,#5A0F3C)",
+  "pieces": [
+   {
+    "src": "images/diwali/01.webp",
+    "thumb": "images/diwali/01-s.webp",
+    "w": 1081,
+    "h": 1080,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/diwali/02.webp",
+    "thumb": "images/diwali/02-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "ads",
+  "section": "company",
+  "company": "StarAgile",
+  "client": "Paid ads",
+  "title": "Certification ads and offers",
+  "description": "Course ads, Diwali and pay-day offers, web banners, and one design resized to 17 banner formats.",
+  "columns": 3,
+  "unit": "pieces",
+  "backdrop": "repeating-conic-gradient(from 0deg at 50% 55%,rgba(255,255,255,.30) 0 10deg,transparent 10.3deg 20deg),linear-gradient(135deg,#FF9A6B,#FF6A4D)",
+  "pieces": [
+   {
+    "src": "images/ads/01.webp",
+    "thumb": "images/ads/01-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/ads/02.webp",
+    "thumb": "images/ads/02-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 3,
+    "gallery": true
+   },
+   {
+    "src": "images/ads/03.webp",
+    "thumb": "images/ads/03-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/ads/04.webp",
+    "thumb": "images/ads/04-s.webp",
+    "w": 300,
+    "h": 600,
+    "cover": 2,
+    "gallery": true
+   },
+   {
+    "src": "images/ads/05.webp",
+    "thumb": "images/ads/05-s.webp",
+    "w": 580,
+    "h": 400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/ads/06.webp",
+    "thumb": "images/ads/06-s.webp",
+    "w": 1280,
+    "h": 672,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/ads/07.webp",
+    "thumb": "images/ads/07-s.webp",
+    "w": 970,
+    "h": 250,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/ads/08.webp",
+    "thumb": "images/ads/08-s.webp",
+    "w": 850,
+    "h": 76,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/ads/09.webp",
+    "thumb": "images/ads/09-s.webp",
+    "w": 1400,
+    "h": 1840,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/ads/10.webp",
+    "thumb": "images/ads/10-s.webp",
+    "w": 1400,
+    "h": 1106,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "brochures",
+  "section": "company",
+  "company": "StarAgile",
+  "client": "Print",
+  "title": "Brochures and learner guides",
+  "description": "Course brochures for the StarAgile certification range, two shown page by page, and three Scrum and SAFe toolkits.",
+  "columns": 3,
+  "unit": "pieces",
+  "backdrop": "repeating-linear-gradient(135deg,rgba(255,255,255,.34) 0 14px,transparent 15px 44px) 0 0/50.1% 100% no-repeat,repeating-linear-gradient(45deg,rgba(255,255,255,.34) 0 14px,transparent 15px 44px) 100% 0/50.1% 100% no-repeat,linear-gradient(135deg,#8FD9CF,#B9A7F0)",
+  "pieces": [
+   {
+    "src": "images/brochures/01.webp",
+    "thumb": "images/brochures/01-s.webp",
+    "w": 1600,
+    "h": 1670,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/brochures/02.webp",
+    "thumb": "images/brochures/02-s.webp",
+    "w": 1352,
+    "h": 1880,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/brochures/03.webp",
+    "thumb": "images/brochures/03-s.webp",
+    "w": 1600,
+    "h": 1670,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/brochures/04.webp",
+    "thumb": "images/brochures/04-s.webp",
+    "w": 991,
+    "h": 1400,
+    "cover": 2,
+    "gallery": true
+   },
+   {
+    "src": "images/brochures/05.webp",
+    "thumb": "images/brochures/05-s.webp",
+    "w": 991,
+    "h": 1400,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/brochures/06.webp",
+    "thumb": "images/brochures/06-s.webp",
+    "w": 991,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/brochures/07.webp",
+    "thumb": "images/brochures/07-s.webp",
+    "w": 991,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/brochures/08.webp",
+    "thumb": "images/brochures/08-s.webp",
+    "w": 991,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/brochures/09.webp",
+    "thumb": "images/brochures/09-s.webp",
+    "w": 991,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/brochures/10.webp",
+    "thumb": "images/brochures/10-s.webp",
+    "w": 991,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/brochures/11.webp",
+    "thumb": "images/brochures/11-s.webp",
+    "w": 991,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/brochures/12.webp",
+    "thumb": "images/brochures/12-s.webp",
+    "w": 1100,
+    "h": 1530,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/brochures/13.webp",
+    "thumb": "images/brochures/13-s.webp",
+    "w": 1100,
+    "h": 1530,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/brochures/14.webp",
+    "thumb": "images/brochures/14-s.webp",
+    "w": 991,
+    "h": 1400,
+    "cover": 3,
+    "gallery": false
+   }
+  ]
+ },
+ {
+  "id": "banners",
+  "section": "company",
+  "company": "StarAgile",
+  "client": "Web and video",
+  "title": "Blog, course and video covers",
+  "description": "One design from each running series: blog banners and course announcements.",
+  "columns": 2,
+  "unit": "pieces",
+  "backdrop": "radial-gradient(circle,rgba(10,80,200,.42) 2.6px,transparent 3.3px) 0 0/24px 24px,linear-gradient(135deg,#FFD84D,#FFB627)",
+  "pieces": [
+   {
+    "src": "images/banners/01.webp",
+    "thumb": "images/banners/01-s.webp",
+    "w": 1200,
+    "h": 627,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/banners/02.webp",
+    "thumb": "images/banners/02-s.webp",
+    "w": 1280,
+    "h": 720,
+    "cover": 2,
+    "gallery": true
+   },
+   {
+    "src": "images/banners/03.webp",
+    "thumb": "images/banners/03-s.webp",
+    "w": 1280,
+    "h": 720,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/banners/04.webp",
+    "thumb": "images/banners/04-s.webp",
+    "w": 1280,
+    "h": 720,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "community",
+  "section": "company",
+  "company": "StarAgile",
+  "client": "Social",
+  "title": "Hiring posts",
+  "description": "Two hiring posts that put the role first, each with its own colour.",
+  "columns": 3,
+  "unit": "posts",
+  "backdrop": "radial-gradient(circle at 8% 12%,rgba(255,255,255,.55) 0 90px,transparent 91px),radial-gradient(circle at 94% 90%,rgba(255,140,160,.35) 0 130px,transparent 131px),radial-gradient(circle at 92% 8%,rgba(35,190,120,.22) 0 60px,transparent 61px),#FFE3DC",
+  "pieces": [
+   {
+    "src": "images/community/01.webp",
+    "thumb": "images/community/01-s.webp",
+    "w": 1081,
+    "h": 1080,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/community/02.webp",
+    "thumb": "images/community/02-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 2,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "outworks",
+  "section": "tests",
+  "company": "",
+  "client": "Outworks",
+  "title": "Amplify Your Voice",
+  "description": "One message in two treatments: a loud neon version and a dark, quieter one.",
+  "columns": 2,
+  "unit": "posts",
+  "backdrop": "repeating-radial-gradient(circle at 50% 50%,rgba(255,255,255,.35) 0 3px,transparent 3.6px 34px),linear-gradient(135deg,#FF3D8B,#FF8A3D)",
+  "pieces": [
+   {
+    "src": "images/outworks/01.webp",
+    "thumb": "images/outworks/01-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/outworks/02.webp",
+    "thumb": "images/outworks/02-s.webp",
+    "w": 1400,
+    "h": 1429,
+    "cover": 2,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "growth",
+  "section": "tests",
+  "company": "",
+  "client": "growth.cx",
+  "title": "Social media growth carousel",
+  "description": "A black and white carousel with one tip and one 3D object on each slide.",
+  "columns": 3,
+  "unit": "pieces",
+  "backdrop": "radial-gradient(circle,rgba(0,0,0,.5) 1.7px,transparent 2.4px) 0 0/20px 20px,#D9F04A",
+  "pieces": [
+   {
+    "src": "images/growth/01.webp",
+    "thumb": "images/growth/01-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/growth/02.webp",
+    "thumb": "images/growth/02-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/growth/03.webp",
+    "thumb": "images/growth/03-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 2,
+    "gallery": true
+   },
+   {
+    "src": "images/growth/04.webp",
+    "thumb": "images/growth/04-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/growth/05.webp",
+    "thumb": "images/growth/05-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/growth/06.webp",
+    "thumb": "images/growth/06-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/growth/07.webp",
+    "thumb": "images/growth/07-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/growth/08.webp",
+    "thumb": "images/growth/08-s.webp",
+    "w": 1200,
+    "h": 627,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "trends",
+  "section": "tests",
+  "company": "",
+  "client": "Marketing carousel",
+  "title": "Top 5 digital marketing trends",
+  "description": "A dark carousel where each trend gets its own gradient icon.",
+  "columns": 3,
+  "unit": "slides",
+  "backdrop": "radial-gradient(circle at 10% 10%,#FF7A59 0,transparent 60%),radial-gradient(circle at 92% 12%,#3FC9FF 0,transparent 55%),radial-gradient(circle at 88% 95%,#FFC14D 0,transparent 60%),#B457F0",
+  "pieces": [
+   {
+    "src": "images/trends/01.webp",
+    "thumb": "images/trends/01-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/trends/02.webp",
+    "thumb": "images/trends/02-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/trends/03.webp",
+    "thumb": "images/trends/03-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 2,
+    "gallery": true
+   },
+   {
+    "src": "images/trends/04.webp",
+    "thumb": "images/trends/04-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/trends/05.webp",
+    "thumb": "images/trends/05-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/trends/06.webp",
+    "thumb": "images/trends/06-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "trading",
+  "section": "tests",
+  "company": "",
+  "client": "TradingFunds",
+  "title": "Weekly trading recap",
+  "description": "A weekly results carousel, from headline numbers to an offer.",
+  "columns": 3,
+  "unit": "slides",
+  "backdrop": "linear-gradient(90deg,rgba(255,255,255,.4) 60%,transparent 60%) 0 100%/12.5% 26% repeat-x,repeating-linear-gradient(0deg,rgba(5,70,60,.14) 0 1px,transparent 1px 36px),linear-gradient(180deg,#8CF0C8,#38CFA6)",
+  "pieces": [
+   {
+    "src": "images/trading/01.webp",
+    "thumb": "images/trading/01-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/trading/02.webp",
+    "thumb": "images/trading/02-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/trading/03.webp",
+    "thumb": "images/trading/03-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/trading/04.webp",
+    "thumb": "images/trading/04-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/trading/05.webp",
+    "thumb": "images/trading/05-s.webp",
+    "w": 1400,
+    "h": 1400,
+    "cover": 2,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "wso",
+  "section": "tests",
+  "company": "",
+  "client": "Wall Street Oasis",
+  "title": "Finance infographics",
+  "description": "Salary and interest-rate news turned into quick visual posts.",
+  "columns": 2,
+  "unit": "posts",
+  "backdrop": "repeating-linear-gradient(0deg,rgba(120,80,0,.16) 0 1px,transparent 1px 18px),radial-gradient(circle at 90% 10%,rgba(255,255,255,.4) 0 130px,transparent 131px),linear-gradient(135deg,#F7E3AE,#E9BE62)",
+  "pieces": [
+   {
+    "src": "images/wso/01.webp",
+    "thumb": "images/wso/01-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/wso/02.webp",
+    "thumb": "images/wso/02-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 2,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "deepseek",
+  "section": "tests",
+  "company": "",
+  "client": "Blog covers",
+  "title": "DeepSeek vs ChatGPT",
+  "description": "Three blog covers that turn an AI comparison into a race, a stage and a desk.",
+  "columns": 3,
+  "unit": "covers",
+  "backdrop": "repeating-linear-gradient(115deg,rgba(255,255,255,.42) 0 26px,transparent 27px 74px),linear-gradient(135deg,#FFB9D6,#FFD59E)",
+  "pieces": [
+   {
+    "src": "images/deepseek/01.webp",
+    "thumb": "images/deepseek/01-s.webp",
+    "w": 1400,
+    "h": 812,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/deepseek/02.webp",
+    "thumb": "images/deepseek/02-s.webp",
+    "w": 1400,
+    "h": 812,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/deepseek/03.webp",
+    "thumb": "images/deepseek/03-s.webp",
+    "w": 1400,
+    "h": 812,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "brightchamps",
+  "section": "tests",
+  "company": "",
+  "client": "BrightCHAMPS",
+  "title": "Hiring, event and certificate",
+  "description": "A hiring post, a talent show poster and a certificate in one purple look.",
+  "columns": 3,
+  "unit": "pieces",
+  "backdrop": "repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,255,255,.38) 0 10deg,transparent 10.3deg 20deg),#FFC93C",
+  "pieces": [
+   {
+    "src": "images/brightchamps/01.webp",
+    "thumb": "images/brightchamps/01-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/brightchamps/02.webp",
+    "thumb": "images/brightchamps/02-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 2,
+    "gallery": true
+   },
+   {
+    "src": "images/brightchamps/03.webp",
+    "thumb": "images/brightchamps/03-s.webp",
+    "w": 842,
+    "h": 596,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "techboost",
+  "section": "tests",
+  "company": "",
+  "client": "TechBoost",
+  "title": "Logo and launch campaign",
+  "description": "A productivity app logo with its reasoning, a launch post and a download banner.",
+  "columns": 2,
+  "unit": "pieces",
+  "backdrop": "repeating-radial-gradient(circle at 50% 110%,rgba(255,190,90,.30) 0 3px,transparent 3.6px 38px),linear-gradient(135deg,#1E2A5A,#3B2F86)",
+  "pieces": [
+   {
+    "src": "images/techboost/01.webp",
+    "thumb": "images/techboost/01-s.webp",
+    "w": 1200,
+    "h": 630,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/techboost/02.webp",
+    "thumb": "images/techboost/02-s.webp",
+    "w": 1400,
+    "h": 438,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/techboost/03.webp",
+    "thumb": "images/techboost/03-s.webp",
+    "w": 477,
+    "h": 2400,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "summer",
+  "section": "tests",
+  "company": "",
+  "client": "Event poster",
+  "title": "Summer Music Festival",
+  "description": "A watercolour beach poster for a summer music event.",
+  "columns": 1,
+  "unit": "poster",
+  "backdrop": "radial-gradient(circle at 50% 46%,#FFF3C2 0 150px,transparent 151px),repeating-conic-gradient(from 0deg at 50% 46%,rgba(255,255,255,.35) 0 10deg,transparent 10.3deg 20deg),linear-gradient(180deg,#FFC24D,#FF8F5E)",
+  "pieces": [
+   {
+    "src": "images/summer/01.webp",
+    "thumb": "images/summer/01-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 1,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "poptopia",
+  "section": "tests",
+  "company": "",
+  "client": "Poptopia",
+  "title": "Christmas pancakes",
+  "description": "A bright seasonal food post with the product as the hero.",
+  "columns": 1,
+  "unit": "post",
+  "backdrop": "repeating-linear-gradient(45deg,#D9304C 0 22px,#FFF1E6 23px 45px)",
+  "pieces": [
+   {
+    "src": "images/poptopia/01.webp",
+    "thumb": "images/poptopia/01-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 1,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "maino",
+  "section": "tests",
+  "company": "",
+  "client": "Maino.ai",
+  "title": "AI marketing posts",
+  "description": "A social post and a key-points slide for an AI marketing tool.",
+  "columns": 2,
+  "unit": "pieces",
+  "backdrop": "radial-gradient(circle at 12% 15%,rgba(90,240,255,.75) 0,transparent 50%),radial-gradient(circle at 88% 88%,rgba(255,120,220,.7) 0,transparent 55%),radial-gradient(circle,rgba(255,255,255,.3) 1.4px,transparent 2.0999999999999996px) 0 0/20px 20px,#6D5CFF",
+  "pieces": [
+   {
+    "src": "images/maino/01.webp",
+    "thumb": "images/maino/01-s.webp",
+    "w": 1080,
+    "h": 1080,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/maino/02.webp",
+    "thumb": "images/maino/02-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "p2p",
+  "section": "tests",
+  "company": "",
+  "client": "Training deck",
+  "title": "Procure to Pay course",
+  "description": "A new-hire course deck with rocket diagrams, comparisons and a full process flow.",
+  "columns": 3,
+  "unit": "slides",
+  "backdrop": "radial-gradient(circle at 88% 14%,rgba(255,255,255,.10) 0 90px,transparent 91px),radial-gradient(circle,rgba(255,255,255,.35) 1.3px,transparent 2.0px) 0 0/34px 34px,linear-gradient(160deg,#0D2A6B,#2B62C9)",
+  "pieces": [
+   {
+    "src": "images/p2p/01.webp",
+    "thumb": "images/p2p/01-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/p2p/02.webp",
+    "thumb": "images/p2p/02-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/p2p/03.webp",
+    "thumb": "images/p2p/03-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/p2p/04.webp",
+    "thumb": "images/p2p/04-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/p2p/05.webp",
+    "thumb": "images/p2p/05-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/p2p/06.webp",
+    "thumb": "images/p2p/06-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/p2p/07.webp",
+    "thumb": "images/p2p/07-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "cendrol",
+  "section": "more",
+  "company": "",
+  "client": "Mobile app",
+  "title": "Cendrol",
+  "description": "A mobile app that lets homeowners follow their construction project, in a bold yellow and dark blue system.",
+  "columns": 1,
+  "unit": "pieces",
+  "backdrop": "repeating-linear-gradient(0deg,rgba(255,255,255,.10) 0 1px,transparent 1px 16px),repeating-linear-gradient(90deg,rgba(255,255,255,.10) 0 1px,transparent 1px 16px),repeating-linear-gradient(0deg,rgba(255,255,255,.18) 0 1px,transparent 1px 80px),repeating-linear-gradient(90deg,rgba(255,255,255,.18) 0 1px,transparent 1px 80px),linear-gradient(135deg,#16294D,#24447A)",
+  "pieces": [
+   {
+    "src": "images/cendrol/01.webp",
+    "thumb": "images/cendrol/01-s.webp",
+    "w": 1000,
+    "h": 1250,
+    "cover": 1,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "eventhq",
+  "section": "more",
+  "company": "",
+  "client": "EventHQ",
+  "title": "Audience dashboard",
+  "description": "An event team’s view of its audience: key numbers, charts and a contact table on one screen.",
+  "columns": 1,
+  "unit": "pieces",
+  "backdrop": "radial-gradient(circle at 10% 88%,rgba(255,255,255,.35) 0 120px,transparent 121px),radial-gradient(circle,rgba(255,255,255,.6) 3px,transparent 3.7px) 0 0/30px 30px,linear-gradient(135deg,#FF8C7A,#FFB88A)",
+  "pieces": [
+   {
+    "src": "images/eventhq/01.webp",
+    "thumb": "images/eventhq/01-s.webp",
+    "w": 1400,
+    "h": 1066,
+    "cover": 1,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "cosmocloud",
+  "section": "more",
+  "company": "",
+  "client": "Cosmocloud",
+  "title": "Cosmocloud",
+  "description": "A landing page hero for a no-code backend service.",
+  "columns": 1,
+  "unit": "pieces",
+  "backdrop": "repeating-radial-gradient(circle at 50% 50%,rgba(90,50,170,.22) 0 2px,transparent 2.6px 46px),radial-gradient(circle at 50% 50%,#FFFFFF 0,transparent 50%),#CDBBFA",
+  "pieces": [
+   {
+    "src": "images/cosmocloud/01.webp",
+    "thumb": "images/cosmocloud/01-s.webp",
+    "w": 1400,
+    "h": 1050,
+    "cover": 1,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "logos",
+  "section": "more",
+  "company": "",
+  "client": "Wordmarks",
+  "title": "Hope and Yugam",
+  "description": "Hope hides two reaching hands in the letter H. Yugam is a college festival wordmark.",
+  "columns": 2,
+  "unit": "logos",
+  "backdrop": "radial-gradient(circle at 0% 100%,rgba(255,255,255,.28) 0 190px,transparent 191px),radial-gradient(circle at 100% 0%,rgba(255,255,255,.28) 0 150px,transparent 151px),linear-gradient(135deg,#E9B949,#C9862B)",
+  "pieces": [
+   {
+    "src": "images/logos/01.webp",
+    "thumb": "images/logos/01-s.webp",
+    "w": 1400,
+    "h": 1397,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/logos/02.webp",
+    "thumb": "images/logos/02-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ },
+ {
+  "id": "threed",
+  "section": "more",
+  "company": "",
+  "client": "3D and motion",
+  "title": "3D scenes",
+  "description": "A tea still life, a lit product scene and a process animation.",
+  "columns": 2,
+  "unit": "scenes",
+  "backdrop": "radial-gradient(circle at 50% 112%,rgba(255,255,255,.30) 0 260px,transparent 261px),radial-gradient(circle at 50% 112%,rgba(255,255,255,.25) 0 190px,transparent 191px),linear-gradient(160deg,#BFD8C2,#86B39A)",
+  "pieces": [
+   {
+    "src": "images/threed/01.webp",
+    "thumb": "images/threed/01-s.webp",
+    "w": 1400,
+    "h": 1050,
+    "cover": 1,
+    "gallery": true
+   },
+   {
+    "src": "images/threed/02.webp",
+    "thumb": "images/threed/02-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   },
+   {
+    "src": "images/threed/03.webp",
+    "thumb": "images/threed/03-s.webp",
+    "w": 1400,
+    "h": 788,
+    "cover": 0,
+    "gallery": true
+   }
+  ]
+ }
+]

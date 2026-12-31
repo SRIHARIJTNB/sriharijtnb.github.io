@@ -1,0 +1,16 @@
+{
+  "name": "srihari-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfolio website with a project database, contact form and admin page",
+  "engines": { "node": ">=22.19" },
+  "scripts": {
+    "seed": "node scripts/build-seed.mjs",
+    "db:local": "npm run seed && wrangler d1 migrations apply DB --local && wrangler d1 execute DB --local --file=seed/seed.sql",
+    "dev": "npm run db:local && wrangler dev",
+    "test": "node --test test/*.test.mjs",
+    "deploy": "npm run seed && wrangler d1 migrations apply DB --remote && wrangler d1 execute DB --remote --yes --file=seed/seed.sql && wrangler deploy"
+  },
+  "devDependencies": { "wrangler": "^4.177.0" }
+}

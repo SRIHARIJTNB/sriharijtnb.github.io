@@ -1,0 +1,34 @@
+# Puts the website on GitHub Pages after every change to the main branch.
+# Turn it on once: Settings > Pages > Source: GitHub Actions.
+name: Publish website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: pages
+        uses: actions/configure-pages@v6
+      # The admin page needs the backend, and link previews need the full address of the picture.
+      - run: |
+          rm -rf public/admin public/_headers
+          sed -i "s|content=\"images/share.jpg\"|content=\"${BASE%/}/images/share.jpg\"|" public/index.html
+        env:
+          BASE: ${{ steps.pages.outputs.base_url }}
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: public }
+      - id: deploy
+        uses: actions/deploy-pages@v5
